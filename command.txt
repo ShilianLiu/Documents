@@ -1,0 +1,13 @@
+ollama run deepseek-r1:8b 
+
+Ollama serve
+
+
+setx /M PATH "%PATH%;C:\Users\LSL\AppData\Local\Programs\Tesseract-OCR"
+setx /M PATH "%PATH%;C:\Users\LSL\AppData\Local\Programs\Release-25.07.0-0\poppler-25.07.0\Library\bin"
+
+
+
+
+
+irm https://get.activated.win | iex
